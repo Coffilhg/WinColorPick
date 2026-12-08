@@ -1,0 +1,21 @@
+{
+  "name": "Testing",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Packages": {
+        "$path": "Packages",
+        "WinColorPick": {
+            "$path": "src/"
+        }
+      },
+      "WinColorPickTest": {
+        "$path": "Tests/Client",
+        "$properties": {
+          "RunContext": "Client"
+        }
+      }
+    }
+  }
+}

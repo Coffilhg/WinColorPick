@@ -1,0 +1,11 @@
+[package]
+name = "coffilhg/wincolorpick"
+author = "Coffilhg"
+content_root = "src"
+version = "0.0.0"
+license = "Apache-2.0"
+
+[dependencies]
+CreateInstanceReaction = "github.com/Coffilhg/Useful-Modules@CreateInstanceReaction/0.2.0"
+Reaction = "github.com/Coffilhg/Useful-Modules@Reaction/1.1.1"
+GreatUIDrag = "github.com/Coffilhg/Useful-Modules@GreatUIDrag/3.1.0"
