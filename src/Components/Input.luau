@@ -1,5 +1,5 @@
 --[[--
-    (From) WinColorPick V0.0.0
+    (From) WinColorPick V0.0.1
     Copyright © 2026 Coffilhg (Roblox UserId 517222346)
 
     This Source Code Form is not a subject to the Repository/Branch LICENSE.

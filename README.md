@@ -16,12 +16,12 @@ I just needed to make this a wally package to License it properly, not a perfect
 - **[Wally](<https://wally.run/package/coffilhg/wincolorpick>)**
 
     ```toml
-    WinColorPick = "coffilhg/wincolorpick@0.0.0"
+    WinColorPick = "coffilhg/wincolorpick@0.0.1"
     ```
-- **[Rotriever](<https://github.com/Coffilhg/WinColorPick/releases/tag/v0.0.0>)**
+- **[Rotriever](<https://github.com/Coffilhg/WinColorPick/releases/tag/v0.0.1>)**
 
     ```toml
-    WinColorPick = "github.com/Coffilhg/WinColorPick@0.0.0"
+    WinColorPick = "github.com/Coffilhg/WinColorPick@0.0.1"
     ```
 
 <!-- **[Creator Store](<https://create.roblox.com/store/category/gameplay?creatorName=coffilhg>)** ~ **[WinColorPick](<https://create.roblox.com/store/asset/123456789/WinColorPick>)**-->

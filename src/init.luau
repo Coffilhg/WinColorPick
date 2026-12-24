@@ -1,5 +1,5 @@
 --[[--
-    WinColorPick V0.0.0
+    WinColorPick V0.0.1
     Copyright © 2026 Coffilhg (Roblox UserId 517222346)
     
     Licensed under the Apache License, Version 2.0 (the "License");
